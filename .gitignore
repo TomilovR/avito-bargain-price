@@ -1,0 +1,12 @@
+.env
+data/
+*.csv
+__pycache__/
+.cache/
+.cache_ollama/
+runs/
+*.safetensors
+*.pt
+*.bin
+*.zip
+*.tar.gz

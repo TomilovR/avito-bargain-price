@@ -1,0 +1,419 @@
+{
+  "val_size": 3621,
+  "val_pos_by_vertical": {
+    "Goods": {
+      "total": 908,
+      "with_price": 315
+    },
+    "Transport": {
+      "total": 1433,
+      "with_price": 745
+    },
+    "Realty": {
+      "total": 687,
+      "with_price": 157
+    },
+    "Services": {
+      "total": 593,
+      "with_price": 47
+    }
+  },
+  "models": {
+    "gemma4_31b_api": {
+      "macro_f1": 0.8833,
+      "std": 0.0157,
+      "ci95": [
+        0.8509,
+        0.9122
+      ],
+      "verticals": {
+        "Goods": 0.949,
+        "Transport": 0.9526,
+        "Realty": 0.9143,
+        "Services": 0.7174
+      },
+      "verticals_std": {
+        "Goods": 0.0114,
+        "Transport": 0.007,
+        "Realty": 0.0202,
+        "Services": 0.0587
+      },
+      "errors": {
+        "ok": 3506,
+        "extra": 39,
+        "miss": 35,
+        "diff_num": 25,
+        "boundary": 16,
+        "total_errors": 115
+      }
+    },
+    "qwen35_4b_ollama": {
+      "macro_f1": 0.7587,
+      "std": 0.0189,
+      "ci95": [
+        0.7212,
+        0.7943
+      ],
+      "verticals": {
+        "Goods": 0.8445,
+        "Transport": 0.8479,
+        "Realty": 0.7651,
+        "Services": 0.5773
+      },
+      "verticals_std": {
+        "Goods": 0.0192,
+        "Transport": 0.0121,
+        "Realty": 0.0315,
+        "Services": 0.0643
+      },
+      "errors": {
+        "ok": 3303,
+        "extra": 56,
+        "miss": 158,
+        "diff_num": 51,
+        "boundary": 53,
+        "total_errors": 318
+      }
+    },
+    "qa_rumodernbert_v1": {
+      "macro_f1": 0.8703,
+      "std": 0.0162,
+      "ci95": [
+        0.8364,
+        0.8987
+      ],
+      "verticals": {
+        "Goods": 0.9369,
+        "Transport": 0.9409,
+        "Realty": 0.9085,
+        "Services": 0.6947
+      },
+      "verticals_std": {
+        "Goods": 0.0119,
+        "Transport": 0.0077,
+        "Realty": 0.0206,
+        "Services": 0.0592
+      },
+      "errors": {
+        "ok": 3482,
+        "extra": 58,
+        "miss": 33,
+        "diff_num": 29,
+        "boundary": 19,
+        "total_errors": 139
+      }
+    },
+    "qa_rumodernbert_v2_thr0": {
+      "macro_f1": 0.8802,
+      "std": 0.0158,
+      "ci95": [
+        0.8464,
+        0.9091
+      ],
+      "verticals": {
+        "Goods": 0.9492,
+        "Transport": 0.9442,
+        "Realty": 0.886,
+        "Services": 0.7416
+      },
+      "verticals_std": {
+        "Goods": 0.0107,
+        "Transport": 0.0072,
+        "Realty": 0.0239,
+        "Services": 0.0566
+      },
+      "errors": {
+        "ok": 3488,
+        "extra": 39,
+        "miss": 54,
+        "diff_num": 21,
+        "boundary": 19,
+        "total_errors": 133
+      }
+    },
+    "joint_v1_thr0": {
+      "macro_f1": 0.8958,
+      "std": 0.0145,
+      "ci95": [
+        0.8648,
+        0.9217
+      ],
+      "verticals": {
+        "Goods": 0.9403,
+        "Transport": 0.942,
+        "Realty": 0.9051,
+        "Services": 0.7957
+      },
+      "verticals_std": {
+        "Goods": 0.0119,
+        "Transport": 0.0077,
+        "Realty": 0.0205,
+        "Services": 0.0514
+      },
+      "errors": {
+        "ok": 3495,
+        "extra": 48,
+        "miss": 30,
+        "diff_num": 30,
+        "boundary": 18,
+        "total_errors": 126
+      }
+    },
+    "joint_numhint_v1_thr0": {
+      "macro_f1": 0.887,
+      "std": 0.0155,
+      "ci95": [
+        0.8541,
+        0.9149
+      ],
+      "verticals": {
+        "Goods": 0.9522,
+        "Transport": 0.9335,
+        "Realty": 0.9068,
+        "Services": 0.7556
+      },
+      "verticals_std": {
+        "Goods": 0.0103,
+        "Transport": 0.0081,
+        "Realty": 0.0203,
+        "Services": 0.0567
+      },
+      "errors": {
+        "ok": 3485,
+        "extra": 41,
+        "miss": 51,
+        "diff_num": 24,
+        "boundary": 20,
+        "total_errors": 136
+      }
+    },
+    "joint_numhint_v2_s42": {
+      "macro_f1": 0.8887,
+      "std": 0.0149,
+      "ci95": [
+        0.8556,
+        0.9152
+      ],
+      "verticals": {
+        "Goods": 0.9464,
+        "Transport": 0.9466,
+        "Realty": 0.9172,
+        "Services": 0.7447
+      },
+      "verticals_std": {
+        "Goods": 0.0108,
+        "Transport": 0.0075,
+        "Realty": 0.0197,
+        "Services": 0.0549
+      },
+      "errors": {
+        "ok": 3498,
+        "extra": 47,
+        "miss": 35,
+        "diff_num": 24,
+        "boundary": 17,
+        "total_errors": 123
+      }
+    },
+    "joint_numhint_v2_s102": {
+      "macro_f1": 0.8912,
+      "std": 0.0147,
+      "ci95": [
+        0.8593,
+        0.9176
+      ],
+      "verticals": {
+        "Goods": 0.9467,
+        "Transport": 0.9488,
+        "Realty": 0.9034,
+        "Services": 0.766
+      },
+      "verticals_std": {
+        "Goods": 0.0109,
+        "Transport": 0.0072,
+        "Realty": 0.021,
+        "Services": 0.0532
+      },
+      "errors": {
+        "ok": 3499,
+        "extra": 54,
+        "miss": 26,
+        "diff_num": 25,
+        "boundary": 17,
+        "total_errors": 122
+      }
+    },
+    "joint_numhint_v2_s202": {
+      "macro_f1": 0.8912,
+      "std": 0.0148,
+      "ci95": [
+        0.8605,
+        0.9171
+      ],
+      "verticals": {
+        "Goods": 0.9437,
+        "Transport": 0.9481,
+        "Realty": 0.9119,
+        "Services": 0.7609
+      },
+      "verticals_std": {
+        "Goods": 0.011,
+        "Transport": 0.0075,
+        "Realty": 0.0199,
+        "Services": 0.0543
+      },
+      "errors": {
+        "ok": 3500,
+        "extra": 51,
+        "miss": 27,
+        "diff_num": 23,
+        "boundary": 20,
+        "total_errors": 121
+      }
+    },
+    "joint_numhint_v2_ens3_val": {
+      "macro_f1": 0.8956,
+      "std": 0.0146,
+      "ci95": [
+        0.8642,
+        0.9211
+      ],
+      "verticals": {
+        "Goods": 0.9528,
+        "Transport": 0.9486,
+        "Realty": 0.9148,
+        "Services": 0.766
+      },
+      "verticals_std": {
+        "Goods": 0.0099,
+        "Transport": 0.0074,
+        "Realty": 0.0199,
+        "Services": 0.0534
+      },
+      "errors": {
+        "ok": 3505,
+        "extra": 47,
+        "miss": 29,
+        "diff_num": 22,
+        "boundary": 18,
+        "total_errors": 116
+      }
+    },
+    "joint_nohint_s42": {
+      "macro_f1": 0.8882,
+      "std": 0.0146,
+      "ci95": [
+        0.8583,
+        0.9142
+      ],
+      "verticals": {
+        "Goods": 0.9393,
+        "Transport": 0.9425,
+        "Realty": 0.9034,
+        "Services": 0.7677
+      },
+      "verticals_std": {
+        "Goods": 0.011,
+        "Transport": 0.0077,
+        "Realty": 0.0214,
+        "Services": 0.0528
+      },
+      "errors": {
+        "ok": 3487,
+        "extra": 68,
+        "miss": 20,
+        "diff_num": 29,
+        "boundary": 17,
+        "total_errors": 134
+      }
+    },
+    "joint_rdrop_v1": {
+      "macro_f1": 0.8949,
+      "std": 0.0146,
+      "ci95": [
+        0.8633,
+        0.9209
+      ],
+      "verticals": {
+        "Goods": 0.953,
+        "Transport": 0.9453,
+        "Realty": 0.9154,
+        "Services": 0.766
+      },
+      "verticals_std": {
+        "Goods": 0.0099,
+        "Transport": 0.0077,
+        "Realty": 0.0196,
+        "Services": 0.0531
+      },
+      "errors": {
+        "ok": 3502,
+        "extra": 50,
+        "miss": 27,
+        "diff_num": 22,
+        "boundary": 20,
+        "total_errors": 119
+      }
+    }
+  },
+  "comparisons": {
+    "joint_numhint_v2_ens3_val_vs_31b": {
+      "paired_bootstrap": {
+        "diff": 0.0122,
+        "std": 0.0156,
+        "ci95": [
+          -0.0184,
+          0.0429
+        ],
+        "p_a_gt_b": 0.775
+      },
+      "error_overlap": {
+        "both_ok": 3452,
+        "only_31b_ok": 54,
+        "only_enc_ok": 53,
+        "both_wrong": 62,
+        "oracle_macro_f1": 0.9388,
+        "where_31b_wins_enc_error_type": {
+          "extra": 19,
+          "miss": 16,
+          "diff_num": 10,
+          "boundary": 9
+        },
+        "where_enc_wins_31b_error_type": {
+          "extra": 11,
+          "miss": 21,
+          "diff_num": 13,
+          "boundary": 8
+        }
+      }
+    },
+    "numhint_vs_nohint_s42": {
+      "diff": 0.0005,
+      "std": 0.0105,
+      "ci95": [
+        -0.0201,
+        0.0197
+      ],
+      "p_a_gt_b": 0.501
+    },
+    "val_3seeds_summary": {
+      "individual_macro_f1": [
+        0.8887,
+        0.8912,
+        0.8912
+      ],
+      "mean": 0.8904,
+      "std": 0.0014,
+      "ensemble_macro_f1": 0.8956,
+      "paired_ens_vs_s42": {
+        "diff": 0.0069,
+        "std": 0.0051,
+        "ci95": [
+          -0.0023,
+          0.0178
+        ],
+        "p_a_gt_b": 0.924
+      }
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "competition": "Avito DS Bootcamp 2027_1 - NLP + LLM (Цена торга)",
+  "test_size": 3349,
+  "scoring_rule": "best_submission_kept",
+  "max_attempts": 7,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemma-4-31b-it zero-shot (Gemini API, thinking=minimal + align_to_buyer)",
+      "script": "scripts/llm_extract.py",
+      "macro_f1": 0.91031,
+      "Goods": 0.959,
+      "Realty": 0.933,
+      "Services": 0.792,
+      "Transport": 0.958,
+      "note": "Верхний ориентир качества по API (лучший зачётный балл на Stepik)"
+    },
+    {
+      "attempt": 2,
+      "model": "deepvk/RuModernBERT-base QA span v2 (150M, label_smoothing=0.05, thr=-2.0)",
+      "script": "scripts/train_span.py",
+      "inference_sec": 8.4,
+      "macro_f1": 0.88270,
+      "Goods": 0.927,
+      "Realty": 0.898,
+      "Services": 0.774,
+      "Transport": 0.932,
+      "note": "Базовый локальный span-экстрактор"
+    },
+    {
+      "attempt": 3,
+      "model": "deepvk/RuModernBERT-base Joint Span v1 (150M, EMA, Multi-Occurrence, thr=-0.5)",
+      "script": "scripts/train_joint_span.py",
+      "inference_sec": 9.3,
+      "macro_f1": 0.89249,
+      "Goods": 0.933,
+      "Realty": 0.894,
+      "Services": 0.804,
+      "Transport": 0.940,
+      "note": "Переход на совместную голову Joint Span + Multi-Occurrence Loss"
+    },
+    {
+      "attempt": 4,
+      "model": "Joint Span + num_hint v2 (150M, 4 ep, bce-smooth=0.02, best-ema-only, thr=0.0, train only)",
+      "script": "scripts/train_joint_span.py",
+      "inference_sec": 8.2,
+      "macro_f1": 0.90412,
+      "Goods": 0.944,
+      "Realty": 0.896,
+      "Services": 0.841,
+      "Transport": 0.935,
+      "note": "Добавлена подсказка порядка чисел покупателя в шапку чата (scripts/num_hint.py)"
+    },
+    {
+      "attempt": 5,
+      "model": "Joint Span + num_hint + enc-dropout=0.1 + R-Drop=0.5 (абляция, thr=0.0, train only)",
+      "script": "scripts/train_joint_span.py",
+      "inference_sec": 8.3,
+      "macro_f1": 0.87884,
+      "Goods": 0.934,
+      "Realty": 0.900,
+      "Services": 0.739,
+      "Transport": 0.943,
+      "note": "Абляция R-Drop: просадила редкую Services, в финал не включена"
+    },
+    {
+      "attempt": 6,
+      "model": "Joint Span + num_hint, 3-seed ensemble (seeds 42, 102, 202, train+val, 4 ep, EMA, thr=0.0)",
+      "script": "run_pipeline.py",
+      "inference_sec": 25.3,
+      "macro_f1": 0.90894,
+      "Goods": 0.944,
+      "Realty": 0.907,
+      "Services": 0.841,
+      "Transport": 0.944,
+      "note": "Финальное полностью локальное решение (статистический паритет с 31B API)"
+    }
+  ]
+}

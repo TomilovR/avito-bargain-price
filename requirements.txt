@@ -1,0 +1,9 @@
+# Основные зависимости для локального обучения и инференса (RuModernBERT Joint Span)
+# Проверено на Python 3.13.2 и RTX 4060 8 ГБ (CUDA 11.8: pip install torch==2.7.1 --index-url https://download.pytorch.org/whl/cu118)
+torch==2.7.1
+transformers==5.17.0
+tokenizers==0.23.2
+safetensors==0.8.0
+huggingface-hub==1.31.0
+numpy==2.3.1
+pandas==2.3.1
